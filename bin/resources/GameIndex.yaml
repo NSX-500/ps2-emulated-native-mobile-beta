@@ -1,0 +1,11 @@
+SLUS-20946:
+  name: "Grand Theft Auto - San Andreas"
+  region: "NTSC-U"
+  compat: 5
+  clampModes:
+    eeClampMode: 2 # Fixes Game freezes during "Reuniting The Families" mission.
+  gsHWFixes:
+    recommendedBlendingLevel: 2 # Fixes blocky heat haze effect.
+    halfPixelOffset: 5 # Helps align radiosity closer to native.
+    autoFlush: 1 # Fixes post-processing.
+    nativeScaling: 4 # Fixes misaligned bloom.
